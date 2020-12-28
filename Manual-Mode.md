@@ -57,4 +57,5 @@ This can be achieved by unhiding hidden columns, by clicking these arrows:
 ### Re-hide things!
 
 You'll see there's now a lot of extra columns, and you'll certainly want to hide some of them.. so right click on the ones you don't want and re-hide them
+
 ![https://bruk.org/wow/images/man8.png](https://bruk.org/wow/images/man8.png)
