@@ -4,6 +4,9 @@ Welcome to the wowspreadsheet wiki!
 ## Getting Started:
 [Setup Guide](https://github.com/brewk/wowspreadsheet/wiki/Setup)
 
+## Updates/Tweaks:
+[9.1 updates](https://github.com/brewk/wowspreadsheet/wiki/Manual-tweaks-for-9.1)
+
 ## Advanced Customization:
 [Using Manual Mode](https://github.com/brewk/wowspreadsheet/wiki/Manual-Mode)
 
