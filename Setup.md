@@ -4,7 +4,7 @@ Click the link and go to the file menu of Google Sheets and click 'USE TEMPLATE'
 
 ![get template](https://bruk.org/wow/images/v2.png)
 
-[Go to Template](https://docs.google.com/spreadsheets/u/2/d/1y1__KqE5XpPQLFxQKhPM8v1d5WffpbqPXsb9LhPzGYg/template/preview?usp=drive_web&ouid=%7BuserId%7D)
+[Go to Template](https://bruk.org/wow)
 
 
 ***
